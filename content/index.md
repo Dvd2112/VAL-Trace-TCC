@@ -176,6 +176,8 @@ Dois estudos **independentes**:
 
 Para isolar o ganho da sobreposição automática, as variantes da regra são comparadas: só Condição A (baseline) × A+B com ≥ 1 componente × A+B com proporção.
 
+Estudo de caso (caso múltiplo): Auriga/CooperaSIS + equipe real como caso primário, projeto pessoal em PHP/Laravel como caso secundário de triangulação — detalhes em [[06-avaliacao#Estudo de caso — Auriga e equipe]].
+
 Detalhes: [[06-avaliacao]].
 
 ---
@@ -227,6 +229,7 @@ Resumo do que ainda precisa ser decidido (o plano completo está no `TODO.md` do
 | [[06-avaliacao]] | TAM, estudo de detecção, variantes |
 | [[07-ferramenta]] | Requisitos e decisões da aplicação |
 | [[08-referencias]] | Referências e leituras |
+| [[09-ia-vibe-architecture]] | Proposta (em avaliação) de IA/Vibe Architecture no núcleo; confronto com o AI Kit |
 
 ---
 

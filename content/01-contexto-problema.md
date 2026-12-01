@@ -54,6 +54,13 @@ Nesta versão o VAL-TRACE é uma ferramenta **independente**, sem integração c
 
 A delimitação concentra a investigação na validade do modelo conceitual, das regras de rastreabilidade e das métricas, evitando que a integração tecnológica introduza variáveis adicionais. Integrações ficam como evolução futura.
 
+## Nota sobre agentes de código (IA)
+
+O núcleo determinístico do VAL-TRACE não muda: a detecção de cobertura e impacto continua sem IA generativa/LLM — isso é opção metodológica deliberada deste Projeto de Pesquisa. O **cenário empírico** de validação, porém, já ocorre num contexto onde agentes de código assistidos por IA (ex.: GitHub Copilot, Claude Code) fazem parte do fluxo de trabalho individual de cada desenvolvedor, inclusive no estudo de caso deste trabalho ([[06-avaliacao#Estudo de caso — Auriga e equipe]]).
+
+> [!note] Revisão de escopo em avaliação — não efetivada
+> Há uma proposta, ainda não validada com o orientador, de levar o uso de IA além do cenário de validação, até a própria camada de captura de decisões. Ver [[09-ia-vibe-architecture]].
+
 ## Fora de escopo (por ora)
 
 - Eliminar comprovadamente o *architectural drift* ou o débito técnico. O estudo investiga se a rastreabilidade ajuda a **identificar antecipadamente** situações que os favorecem.

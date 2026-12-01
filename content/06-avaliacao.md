@@ -4,6 +4,36 @@ title: Estratégia de avaliação
 
 Dois estudos **independentes**: um mede percepção, o outro mede capacidade de detecção.
 
+## Estudo de caso — Auriga e equipe
+
+**Caso primário:** ecossistema Auriga/CooperaSIS (Rails/React, mantido profissionalmente pelo autor), cuja arquitetura é documentada pelo **AI Kit** — vault de ADRs em Markdown publicado via Quartz. A equipe tem 5 devs; na prática, apenas 2 mantêm o vault de forma quase constante (um dev e um QA que também desenvolve produtos internos). Isso dá um corpus multiautor (não solo), mas concentrado — não uma amostra representativa da equipe inteira. Ver [[09-ia-vibe-architecture#Confronto com o AI Kit (caso Auriga)]].
+
+**Caso secundário (triangulação):** projeto pessoal do autor, fora do vínculo empregatício, em stack distinta (PHP/Laravel). Adoção prospectiva do modelo de dados do VAL-TRACE a partir de dez/2026 — contraponto independente (projeto, empregador e stack diferentes) ao caso primário.
+
+> [!warning] Pendências antes da coleta
+> - Autorização formal da empresa para uso dos ADRs do Auriga com fins acadêmicos, e definição do que será anonimizado.
+> - Termo de consentimento para os colegas de equipe participantes da avaliação de aceitação.
+
+### Adoção desigual como achado, não só limitação
+
+A concentração de uso (2 de 5 devs) é tratada como objeto de análise, não só como ameaça à validade:
+
+- **Quantitativo:** segmentar CA/ID/TO por autor/responsável de módulo — comparar módulos dos 2 devs ativos contra os dos 3 inativos. Hipótese: módulos dos inativos devem ter cobertura mais baixa/orfandade mais alta.
+- **Qualitativo:** estender o TAM aos 5 devs (não só aos 2 ativos), com um roteiro curto sobre barreiras percebidas (tempo, prioridade, hábito).
+
+### Desenho pré/pós (proposta, sujeita a prazo)
+
+Em vez de só comparar os dois grupos num corte transversal, avaliar a **implantação** nos 3 devs inativos como intervenção observada:
+
+1. **Linha de base** — TAM + barreiras percebidas (5 devs) + CA/TO atual dos módulos dos 3 inativos.
+2. **Implantação** — orientação para registrar decisões no formato do AI Kit, numa janela de tempo definida.
+3. **Remedição** — TAM/SUS pós-exposição + CA/TO dos mesmos módulos; comparar antes/depois.
+
+> [!question] Depende do cronograma
+> Este desenho precisa de tempo para três fases sequenciais mais análise. Sem folga suficiente (recomendação: ~4–6 semanas), manter só a comparação transversal acima e registrar o pré/pós como **trabalho futuro**.
+
+Ameaças específicas deste desenho: efeito observador (Hawthorne), intervenção mínima/fraca fidelidade de rollout, necessidade de consentimento explícito dos colegas.
+
 ## Estudo 1 — Aceitação da ferramenta (TAM)
 
 Avalia o **Technology Acceptance Model**:

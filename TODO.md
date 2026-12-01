@@ -30,14 +30,20 @@ Fora de `content/` de propósito: não é publicado no site. Ordenado por priori
 - [ ] **TAM:** número de participantes, perfil, tarefa, instrumento (itens em português, escala), análise; decidir se o SUS entra.
 - [ ] **Ameaças à validade:** listar (preenchimento manual, viés dos especialistas, tamanho amostral, generalização).
 - [ ] **Comitê de ética / TCLE**, se exigido pela instituição para participantes humanos. Confirmar com o orientador.
+- [x] **Estudo de caso definido:** caso múltiplo (Yin) — primário: Auriga/CooperaSIS + equipe real (AI Kit); secundário: projeto pessoal em PHP/Laravel, fora do vínculo empregatício. Ver `06-avaliacao`.
+- [ ] **Autorização formal da Grifo Sistemas** para uso dos ADRs do Auriga (caso primário) com fins acadêmicos, e definição do que será anonimizado/generalizado no texto final.
+- [ ] **Escolher o projeto pessoal em PHP/Laravel** que será o caso secundário e começar a registrar ADRs nele desde já (coleta é majoritariamente prospectiva).
+- [ ] **Desenhar o instrumento (quantitativo + qualitativo) da análise de adoção** (2 de 5 devs usam o AI Kit constantemente) — ver `06-avaliacao#Adoção desigual como achado`.
+- [ ] **Decidir o desenho pré/pós de implantação** (`06-avaliacao#Desenho pré/pós`) vs. manter só a comparação transversal — depende de quanto prazo resta até a entrega/defesa.
 
 ## D. Fundamentação e posicionamento
 
 - [ ] **Revisão da literatura** com protocolo simples (bases, strings de busca, critérios de inclusão): ADRs, rastreabilidade de decisões, *architectural drift/erosion*, débito técnico arquitetural.
 - [ ] **Trabalhos relacionados / ferramentas existentes:** comparar adr-tools, MADR, Log4brains, Structurizr, ArchUnit e afins em uma tabela (o que cobrem × o que o VAL-TRACE adiciona). Deixar a lacuna de pesquisa explícita.
 - [ ] **Justificar a tríade C4 + 4+1 + IAF** pelo efeito no modelo, ou reduzir. (`04-framework/fundamentacao`)
-- [ ] **Completar `08-referencias`** com citações verificadas (as atuais estão marcadas "verificar").
+- [x] **Completar `08-referencias`** com citações verificadas.
 - [ ] **Preparar as ADRs do próprio VAL-TRACE** (`content/decisoes/`): decisões de modelo e de stack como dogfooding e como cenário de teste.
+- [x] **Posicionar frente ao ai-memory (Fabio Akita)** e ao AI Kit real (caso Auriga) — ver `content/09-ia-vibe-architecture.md`.
 
 ## E. Ferramenta
 
@@ -51,7 +57,7 @@ Fora de `content/` de propósito: não é publicado no site. Ordenado por priori
 
 ## F. Documento e processo
 
-- [ ] **Reunião com o orientador** para validar: escopo, critérios de avaliação, necessidade de ética, cronograma.
+- [ ] **Reunião com o orientador** para validar: escopo (inclusive a proposta de levar a IA além do cenário de validação, ver `content/09-ia-vibe-architecture.md`), critérios de avaliação, necessidade de ética, cronograma.
 - [ ] **Cronograma** por fase DSR, com marcos (modelo fechado → protótipo → coleta → escrita).
 - [ ] **Glossário** (ADR, vigente, afetado, recoberto, órfão, módulo, componente, contêiner) para fixar a terminologia.
 - [ ] **Padronizar pt-BR** ("registro/equipes") e termos em inglês (*drift*, *ground truth*).
